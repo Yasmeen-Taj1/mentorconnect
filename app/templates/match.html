@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Matches</title></head>
+<body>
+    <h2>Your Matches</h2>
+    {% for user in matches %}
+        <p><strong>{{ user.username }}</strong> — {{ user.role }}</p>
+        <p>Skills: {{ user.skills }}</p>
+        <p>Goals: {{ user.goals }}</p>
+        <hr>
+    {% else %}
+        <p>No matches found.</p>
+    {% endfor %}
+    <a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+</body>
+</html>

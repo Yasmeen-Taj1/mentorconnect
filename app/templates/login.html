@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>Log In</title></head>
+<body>
+    <h2>Log In</h2>
+    <form method="POST">
+        {{ form.hidden_tag() }}
+        {{ form.email.label }} {{ form.email() }}<br>
+        {{ form.password.label }} {{ form.password() }}<br>
+        {{ form.submit() }}
+    </form>
+    <a href="{{ url_for('signup') }}">Don't have an account? Sign up</a>
+</body>
+</html>

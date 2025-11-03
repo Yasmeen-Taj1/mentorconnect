@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: mentorconnect
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app.__init__:create_app()
+    envVars:
+      - key: SECRET_KEY
+        value: your-secret-key
